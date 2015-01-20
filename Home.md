@@ -8,7 +8,7 @@ OCADrone tools are installed in `/ocadrone/apps/tool_directory/tool_binaries`. T
 
 ### Installation process
 * `install.sh` create base hierarchy and check if everything is ok
-* tool repository is locally cloned by the script
+* tool repository is locally cloned by the script: you must provide the repository address in the `variables.sh` file
 * the script call your `make build` or `make whatever` to build your tool(s)
 * the script call your `make install` to install your tool: **you** must write your own *install* target
 
