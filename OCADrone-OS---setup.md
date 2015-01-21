@@ -8,4 +8,4 @@ The `configure-raspbian.sh` script from `installer/ocadrone-os/setup` can config
 * OCADrone tools are installed
 
 ## Changleog
-A more complete *changelog* is available at [http://wiki.ocadrone.com/doku.php?id=ocadrone:os:details_en](OCADrone wiki).
+A more complete *changelog* is available at [OCADrone wiki](http://wiki.ocadrone.com/doku.php?id=ocadrone:os:details_en)
